@@ -1,0 +1,12 @@
+.lazy-video-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.lazy-video-container video {
+  display: block;
+}
+
+.lazy-video-poster {
+  pointer-events: none;
+}
