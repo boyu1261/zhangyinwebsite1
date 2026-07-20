@@ -93,7 +93,7 @@ const Hero = () => {
             transition: 'opacity 1s ease-in-out',
           }}
         >
-          <source src="酷炫打斗.mp4" type="video/mp4" />
+          <source src="/酷炫打斗.mp4" type="video/mp4" />
         </video>
       </div>
 
