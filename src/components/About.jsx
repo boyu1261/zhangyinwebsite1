@@ -117,7 +117,7 @@ const About = () => {
  border: '3px solid rgba(255, 255, 255, 0.1)',
  }}>
  <LazyImage
-src="/wo.jpg"
+src="./wo.jpg"
 alt="张印"
  style={{ width: '100%', height: '100%', objectFit: 'cover' }}
  />
